@@ -8,6 +8,13 @@ This repository provides:
 - a pretrained checkpoint stored with Git LFS
 - a minimal frame cache for demonstration
 
+## Requirements
+
+- Python 3.9 or newer
+- pip (Python package installer)
+- Git
+- Git LFS (for downloading the pretrained model)
+
 
 ## Install & run
 
@@ -19,17 +26,16 @@ Run the following command to clone the repository:
 
 Then change into the project directory:
 
-cd ASL_Recognition
-
+`cd ASL_Recognition`
 
 ### Install dependencies
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ### Download pretrained model (Git LFS must be installed)
-git lfs pull
+`git lfs pull`
 
 ### Run demo (inference only)
-python demo.py --demo --demo_n 20
+`python demo.py --demo --demo_n 20`
 
 
 ## Demo mode
