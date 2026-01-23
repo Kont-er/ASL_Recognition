@@ -1,6 +1,7 @@
 # ASL_Recognition
 
 American Sign Language (ASL) video recognition using an R3D-18 (3D ResNet) model trained on pre-extracted frame caches.
+
 This model is aimed at general conversations as well as for conversations with healthcare personell.
 
 This repository provides:
