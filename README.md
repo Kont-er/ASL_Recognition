@@ -12,7 +12,7 @@ This repository provides:
 ## Install & run
 
 ### Clone the repository
-git clone git@github.com:Kont-er/ASL_Recognition.git
+git clone 'git@github.com:Kont-er/ASL_Recognition.git'
 cd ASL_Recognition
 
 ### Install dependencies
