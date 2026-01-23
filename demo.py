@@ -21,11 +21,9 @@ try:
     from turbojpeg import TurboJPEG
     _JPEG = TurboJPEG()
     USE_TURBOJPEG = True
-    print("[INFO] Using TurboJPEG for JPEG decoding.")
 except Exception:
     _JPEG = None
     USE_TURBOJPEG = False
-    print("[INFO] TurboJPEG not found; using cv2.imread().")
 
 
 VIDEO_ROOT = "ForTraining"
@@ -683,4 +681,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
