@@ -12,8 +12,15 @@ This repository provides:
 ## Install & run
 
 ### Clone the repository
-git clone 'git@github.com:Kont-er/ASL_Recognition.git'
+
+Run the following command to clone the repository:
+
+`git clone git@github.com:Kont-er/ASL_Recognition.git`
+
+Then change into the project directory:
+
 cd ASL_Recognition
+
 
 ### Install dependencies
 pip install -r requirements.txt
