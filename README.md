@@ -4,11 +4,26 @@ American Sign Language (ASL) video recognition using an R3D-18 (3D ResNet) model
 
 This model is aimed at general conversations as well as for conversations with healthcare personell.
 
+
+
 This repository provides:
 - a unified training and evaluation script
 - a lightweight inference demo mode
 - a pretrained checkpoint stored with Git LFS
 - a minimal frame cache for demonstration
+
+## Example
+
+### It takes a set of labeled images representing a video of a sign as the input:
+<img width="433" height="224" alt="B2" src="https://github.com/user-attachments/assets/8eaa4ae9-86b8-409a-8a8d-fd6134e8f71b" />
+In this case the images represent the frames of a signer performing the 'Dizzy' sign.
+
+### And outputs the most probable sign that appears in this video:
+<img width="412" height="40" alt="B1" src="https://github.com/user-attachments/assets/435e85de-4233-4157-8c6e-d4837d14a24b" />
+
+### This model can also be used in real time using a webcam.
+<img width="337" height="254" alt="b3" src="https://github.com/user-attachments/assets/a98abd47-ecf7-4f46-a183-008ad2356fd9" />
+It outputs the probability of a specific sign and at this point shows nothing as the signer is still performing the 'Me' sign.
 
 ## Requirements
 
